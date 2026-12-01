@@ -16,6 +16,6 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/dasimon135/daikin_madoka/issues",
   "loggers": ["pymadoka"],
-  "requirements": ["pymadoka-ng @ git+https://github.com/andreaippo/pymadoka.git@a271a09cea5ddadb3c965c4d81a527550415ece5"],
+  "requirements": ["pymadoka-ng @ git+https://github.com/andreaippo/pymadoka.git@ceb57c48431821a7ab8a53fce4037502a657343d"],
   "version": "3.14.1"
 }
