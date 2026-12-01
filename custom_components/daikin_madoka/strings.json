@@ -157,8 +157,8 @@
         "name": "Ring behaviour",
         "state": {
           "normal": "Normal",
-          "hotel_1": "Hotel 1",
-          "hotel_2": "Hotel 2"
+          "hotel_1": "Hotel 1 · no blinking on error",
+          "hotel_2": "Hotel 2 · ring off when the screen dims"
         }
       }
     },

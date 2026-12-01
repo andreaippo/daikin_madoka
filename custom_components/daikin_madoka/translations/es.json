@@ -157,8 +157,8 @@
         "name": "Comportamiento del anillo",
         "state": {
           "normal": "Normal",
-          "hotel_1": "Hotel 1",
-          "hotel_2": "Hotel 2"
+          "hotel_1": "Hotel 1 · sin parpadeo en caso de error",
+          "hotel_2": "Hotel 2 · anillo apagado con la pantalla atenuada"
         }
       }
     },

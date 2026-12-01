@@ -157,8 +157,8 @@
         "name": "Comportamento dell'anello",
         "state": {
           "normal": "Normale",
-          "hotel_1": "Hotel 1",
-          "hotel_2": "Hotel 2"
+          "hotel_1": "Hotel 1 · nessun lampeggio su errore",
+          "hotel_2": "Hotel 2 · anello spento con schermo attenuato"
         }
       }
     },
